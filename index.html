@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulário de Qualificação</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="form-section">
+  <div class="form-container">
+    <h1>Nos conte mais sobre sua empresa</h1>
+    <h3>Entraremos em contato em até 3 minutos</h3>
+    <form id="qualifyForm">
+      <label for="nome">Nome da pessoa</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+      <label for="tempo">Tempo de empresa</label>
+      <input type="text" id="tempo" name="tempo" placeholder="Ex: 5 anos" required>
+
+      <label for="faturamento">Faturamento anual</label>
+      <input type="text" id="faturamento" name="faturamento" placeholder="Ex: R$ 1.000.000" required>
+
+      <label for="desafio">Qual maior dificuldade da sua empresa hoje?</label>
+      <textarea id="desafio" name="desafio" placeholder="Descreva os desafios da sua empresa..." required></textarea>
+
+      <button type="submit" class="submit-btn">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
